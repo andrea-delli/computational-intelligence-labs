@@ -1,8 +1,8 @@
 # Computational Intelligence Labs
 
 This repository contains coursework for the Computational Intelligence (CI)
-master's course: three laboratory exercises and a larger final project. Most
-work is organized as Jupyter notebooks, with supporting datasets, plots, and
+master's course from Polytechnic of Turin: three laboratory exercises and a larger final project.
+Most work is organized as Jupyter notebooks, with supporting datasets, plots, and
 saved results kept alongside the relevant exercise.
 
 ## Repository contents
