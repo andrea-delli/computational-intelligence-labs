@@ -66,8 +66,8 @@ Mean Squared Error (MSE) and full expressions for each target function:
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/RonPlusSign">
-        <img src="https://github.com/RonPlusSign.png" width="50px" style="border-radius: 50%; border: none;" alt=""/>
+      <a href="https://github.com/andrea-delli">
+        <img src="https://github.com/andrea-delli.png" width="50px" style="border-radius: 50%; border: none;" alt=""/>
         <br />
         <sub>Andrea Delli</sub>
       </a>
